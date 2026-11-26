@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carnes Ypê | Carnes nobres, assados e entrega em São João da Boa Vista – SP</title>
+  <meta name="description" content="Carnes Ypê – Av. Profª. Isette Correa Fontão, 1220, Jd dos Ipês, São João da Boa Vista – SP. Carnes nobres e Angus, cortes do dia a dia, kits semanais, linguiças artesanais, assados, peixes e entrega. Peça pelo WhatsApp (19) 99674-5602." />
+  <meta name="theme-color" content="#0b0b0b" />
+
+  <!-- Open Graph (compartilhamento em WhatsApp / redes sociais) -->
+  <meta property="og:title" content="Carnes Ypê | São João da Boa Vista – SP" />
+  <meta property="og:description" content="Carnes nobres e Angus, assados, kits semanais, linguiças artesanais, peixes e entrega. Peça pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/banner.jpg" />
+
+  <link rel="icon" href="img/logo.jpg" />
+
+  <!-- Fontes (Google Fonts) — citadas na Política de Privacidade -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================
+       1. VARIÁVEIS DE TEMA (preto profundo + carvão + amarelo/ouro)
+       ========================================================= */
+    :root {
+      --preto: #0b0b0b;
+      --grafite: #151515;
+      --grafite-2: #1d1d1d;
+      --grafite-3: #2a2a2a;
+      --amarelo: #ffd400;
+      --ouro: #ffb800;
+      --texto: #f4f4f4;
+      --texto-suave: #b9b9b9;
+      --verde-wa: #25d366;
+      --vermelho: #ff5a4e;
+      --raio: 18px;
+      --sombra: 0 18px 40px rgba(0, 0, 0, .55);
+      --brilho: 0 0 0 1px rgba(255, 212, 0, .35), 0 14px 40px rgba(255, 184, 0, .18);
+      --fonte-titulo: "Oswald", "Arial Narrow", Impact, sans-serif;
+      --fonte-texto: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --largura: 1180px;
+      --header-h: 74px;
+    }
+
+    /* =========================================================
+       2. BASE
+       ========================================================= */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); }
+    body {
+      margin: 0; font-family: var(--fonte-texto); background: var(--preto); color: var(--texto);
+      line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: var(--amarelo); }
+    a:hover { color: var(--ouro); }
+    h1, h2, h3 { font-family: var(--fonte-titulo); line-height: 1.12; margin: 0 0 .5em; letter-spacing: .5px; }
+    p { margin: 0 0 1em; }
+    .container { width: min(100% - 32px, var(--largura)); margin-inline: auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    :focus-visible { outline: 3px solid var(--amarelo); outline-offset: 3px; border-radius: 6px; }
+
+    .pular-conteudo {
+      position: absolute; left: 12px; top: -60px; z-index: 999;
+      background: var(--amarelo); color: #000; padding: 10px 16px; border-radius: 8px; font-weight: 700;
+    }
+    .pular-conteudo:focus { top: 12px; }
+
+    .secao { padding: clamp(64px, 9vw, 110px) 0; position: relative; }
+    .secao--alt { background: linear-gradient(180deg, var(--grafite) 0%, var(--preto) 100%); }
+    .secao__topo { text-align: center; max-width: 740px; margin: 0 auto 48px; }
+    .etiqueta {
+      display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+      color: #000; background: var(--amarelo); padding: 6px 14px; border-radius: 999px; margin-bottom: 14px;
+    }
+    .secao__titulo { font-size: clamp(2rem, 4.5vw, 3rem); text-transform: uppercase; }
+    .secao__titulo span { color: var(--amarelo); }
+    .secao__sub { color: var(--texto-suave); font-size: 1.05rem; }
+    .a-confirmar { color: var(--ouro); font-style: italic; font-weight: 500; }
+
+    /* =========================================================
+       3. BOTÕES
+       ========================================================= */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      font-family: var(--fonte-texto); font-weight: 700; font-size: 1rem; text-decoration: none;
+      padding: 14px 24px; border-radius: 999px; border: 2px solid transparent; cursor: pointer;
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease; line-height: 1.1;
+    }
+    .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+    .btn--amarelo { background: linear-gradient(135deg, var(--amarelo), var(--ouro)); color: #000; }
+    .btn--amarelo:hover { color: #000; transform: translateY(-2px); box-shadow: 0 10px 28px rgba(255, 196, 0, .4); }
+    .btn--wa { background: var(--verde-wa); color: #04210f; }
+    .btn--wa:hover { color: #04210f; transform: translateY(-2px); box-shadow: 0 10px 28px rgba(37, 211, 102, .35); }
+    .btn--contorno { border-color: var(--amarelo); color: var(--amarelo); background: transparent; }
+    .btn--contorno:hover { background: var(--amarelo); color: #000; }
+    .btn--pequeno { padding: 10px 18px; font-size: .92rem; }
+    .btn--bloco { width: 100%; }
+
+    /* =========================================================
+       4. HEADER
+       ========================================================= */
+    .header {
+      position: fixed; inset: 0 0 auto 0; z-index: 100; height: var(--header-h);
+      background: rgba(11, 11, 11, .72); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 212, 0, .12); transition: background .3s ease, box-shadow .3s ease;
+    }
+    .header.rolado { background: rgba(11, 11, 11, .96); box-shadow: 0 6px 24px rgba(0, 0, 0, .5); }
+    .header__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .marca { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--texto); }
+    .marca__logo {
+      width: 50px; height: 50px; border-radius: 12px; overflow: hidden; flex-shrink: 0; position: relative;
+      background: linear-gradient(135deg, var(--amarelo), var(--ouro)); border: 2px solid var(--amarelo);
+    }
+    .marca__logo img { width: 100%; height: 100%; object-fit: cover; background: #000; }
+    .marca__logo .monograma { /* fallback do logo */
+      position: absolute; inset: 0; display: none; place-items: center;
+      font-family: var(--fonte-titulo); font-weight: 700; color: #000; font-size: 1.25rem;
+    }
+    .marca__logo.sem-imagem img { display: none; }
+    .marca__logo.sem-imagem .monograma { display: grid; }
+    .marca__nome { font-family: var(--fonte-titulo); font-size: 1.45rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; line-height: 1; }
+    .marca__nome span { color: var(--amarelo); }
+    .marca__nome small { display: block; font-family: var(--fonte-texto); font-size: .68rem; font-weight: 500; letter-spacing: 1.6px; color: var(--texto-suave); margin-top: 4px; }
+
+    .nav { display: flex; align-items: center; gap: 2px; }
+    .nav a.nav__link {
+      color: var(--texto); text-decoration: none; font-weight: 500; font-size: .93rem;
+      padding: 8px 11px; border-radius: 8px; position: relative; transition: color .2s;
+    }
+    .nav a.nav__link::after {
+      content: ""; position: absolute; left: 11px; right: 11px; bottom: 3px; height: 2px;
+      background: var(--amarelo); transform: scaleX(0); transform-origin: left; transition: transform .25s ease;
+    }
+    .nav a.nav__link:hover, .nav a.nav__link.ativo { color: var(--amarelo); }
+    .nav a.nav__link:hover::after, .nav a.nav__link.ativo::after { transform: scaleX(1); }
+    .nav .btn { margin-left: 8px; }
+
+    .menu-toggle {
+      display: none; background: none; border: 2px solid var(--grafite-3); color: var(--amarelo);
+      width: 46px; height: 46px; border-radius: 12px; cursor: pointer; align-items: center; justify-content: center;
+    }
+    .menu-toggle svg { width: 24px; height: 24px; }
+
+    @media (max-width: 1000px) {
+      .menu-toggle { display: inline-flex; }
+      .nav {
+        position: fixed; top: var(--header-h); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 4px;
+        background: rgba(11, 11, 11, .98); padding: 16px; border-bottom: 1px solid rgba(255, 212, 0, .2);
+        transform: translateY(-120%); visibility: hidden; transition: transform .3s ease, visibility .3s;
+        max-height: calc(100vh - var(--header-h)); overflow-y: auto;
+      }
+      .nav.aberto { transform: translateY(0); visibility: visible; }
+      .nav a.nav__link { padding: 14px; font-size: 1.05rem; border-bottom: 1px solid var(--grafite-2); }
+      .nav a.nav__link::after { display: none; }
+      .nav .btn { margin: 10px 0 0; }
+    }
+    @media (max-width: 420px) { .marca__nome small { display: none; } }
+
+    /* =========================================================
+       5. FOTO COM MOLDURA (sem cortar nem distorcer)
+       Cópia desfocada preenche o fundo; a foto principal fica
+       inteira na frente (object-fit: contain).
+       ========================================================= */
+    .foto { position: relative; overflow: hidden; background: var(--grafite-2); isolation: isolate; }
+    .foto img { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .foto .foto__fundo { object-fit: cover; filter: blur(22px) brightness(.55) saturate(1.2); transform: scale(1.15); z-index: -1; }
+    .foto .foto__principal { object-fit: contain; transition: transform .6s ease; }
+    .foto.sem-imagem img { display: none; }
+    .foto.sem-imagem { /* fallback elegante quando a imagem não existe */
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255, 212, 0, .18), transparent 55%),
+        repeating-linear-gradient(135deg, #1a1a1a 0 14px, #161616 14px 28px);
+    }
+    .foto.sem-imagem::after {
+      content: attr(data-rotulo); position: absolute; inset: 0; display: grid; place-items: center; text-align: center;
+      padding: 90px 20px 20px; font-family: var(--fonte-titulo); text-transform: uppercase; letter-spacing: 2px;
+      font-size: 1.1rem; color: var(--amarelo);
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23ffd400' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' opacity='.55'%3E%3Cpath d='M20 44c-8-4-10-16-2-24 9-9 26-9 31 2 4 9-2 19-11 22-6 2-12 3-18 0z'/%3E%3Ccircle cx='36' cy='30' r='5'/%3E%3C/svg%3E") center 30% / 64px no-repeat;
+    }
+
+    /* =========================================================
+       5B. MARCA D'ÁGUA DO LOGO NO HERO
+       ========================================================= */
+    .hero__marca-agua {
+      position: absolute;
+      right: -8%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: min(72vw, 720px);
+      aspect-ratio: 1 / 1;
+      opacity: .07;
+      pointer-events: none;
+      z-index: 0;
+      filter: grayscale(100%) contrast(1.12);
+      -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, .95) 35%, transparent 74%);
+      mask-image: radial-gradient(circle, rgba(0, 0, 0, .95) 35%, transparent 74%);
+    }
+    .hero__marca-agua img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .hero__marca-agua.oculto {
+      display: none;
+    }
+    .hero__grid {
+      z-index: 1;
+    }
+    @media (max-width: 900px) {
+      .hero__marca-agua {
+        right: 50%;
+        top: 42%;
+        transform: translate(50%, -50%);
+        width: min(92vw, 480px);
+        opacity: .06;
+      }
+    }
+
+    /* =========================================================
+       6. HERO
+       ========================================================= */
+    .hero {
+      min-height: 100vh; min-height: 100svh; padding: calc(var(--header-h) + 40px) 0 70px;
+      display: flex; align-items: center; position: relative; overflow: hidden;
+      background:
+        radial-gradient(ellipse at 85% 20%, rgba(255, 184, 0, .16), transparent 55%),
+        radial-gradient(ellipse at 5% 90%, rgba(255, 212, 0, .08), transparent 50%), var(--preto);
+    }
+    .hero::before {
+      content: ""; position: absolute; right: -10%; top: -20%; width: 55%; height: 140%;
+      background: linear-gradient(160deg, rgba(255, 212, 0, .07), transparent 60%); transform: skewX(-12deg); pointer-events: none;
+    }
+    .hero__grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 5vw, 64px); align-items: center; position: relative; }
+    .status {
+      display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; padding: 8px 16px 8px 12px; border-radius: 999px;
+      background: var(--grafite-2); border: 1px solid var(--grafite-3); font-weight: 600; font-size: .92rem; margin-bottom: 22px;
+    }
+    .status__ponto { width: 11px; height: 11px; border-radius: 50%; background: var(--texto-suave); position: relative; }
+    .status--aberto .status__ponto { background: var(--verde-wa); }
+    .status--aberto .status__ponto::after {
+      content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--verde-wa); animation: pulso 1.8s ease-out infinite;
+    }
+    .status--quase .status__ponto { background: var(--ouro); }
+    .status--fechado .status__ponto { background: var(--vermelho); }
+    .status__detalhe { color: var(--texto-suave); font-weight: 500; }
+    @keyframes pulso { from { transform: scale(.7); opacity: 1; } to { transform: scale(1.7); opacity: 0; } }
+
+    .hero__titulo { font-size: clamp(2.4rem, 6vw, 4.4rem); text-transform: uppercase; font-weight: 700; }
+    .hero__titulo .destaque { background: linear-gradient(135deg, var(--amarelo), var(--ouro)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero__texto { font-size: clamp(1.02rem, 1.6vw, 1.18rem); color: var(--texto-suave); max-width: 580px; margin-bottom: 26px; }
+    .hero__texto strong { color: var(--texto); }
+    .hero__acoes { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero__selos { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
+    .hero__selos li {
+      display: inline-flex; align-items: center; gap: 6px; font-size: .86rem; font-weight: 600;
+      padding: 6px 12px; border-radius: 999px; background: var(--grafite-2); border: 1px solid var(--grafite-3);
+    }
+    .hero__selos svg { width: 15px; height: 15px; color: var(--amarelo); }
+
+    .hero__moldura { position: relative; padding: 14px; }
+    .hero__moldura::before {
+      content: ""; position: absolute; inset: 0; border: 2px solid var(--amarelo); border-radius: calc(var(--raio) + 8px);
+      transform: translate(14px, 14px); opacity: .55;
+    }
+    .hero__moldura .foto { aspect-ratio: 4 / 3.4; border-radius: var(--raio); box-shadow: var(--sombra); border: 1px solid rgba(255, 212, 0, .35); }
+    .hero__selo-flutuante {
+      position: absolute; left: -6px; bottom: 26px; z-index: 2; background: linear-gradient(135deg, var(--amarelo), var(--ouro)); color: #000;
+      font-family: var(--fonte-titulo); text-transform: uppercase; font-weight: 700; letter-spacing: 1px;
+      padding: 12px 18px; border-radius: 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, .5); line-height: 1.1;
+    }
+    .hero__selo-flutuante small { display: block; font-family: var(--fonte-texto); font-weight: 600; font-size: .72rem; letter-spacing: 1.5px; }
+
+    @media (max-width: 900px) {
+      .hero__grid { grid-template-columns: 1fr; }
+      .hero__moldura { order: -1; max-width: 560px; margin-inline: auto; width: 100%; }
+      .hero { min-height: auto; }
+    }
+
+    /* =========================================================
+       7. VITRINE (5 cards: 3 em cima + 2 embaixo no desktop)
+       ========================================================= */
+    .vitrine { display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px; }
+    .vitrine .card { grid-column: span 2; }
+    .vitrine .card:nth-child(4), .vitrine .card:nth-child(5) { grid-column: span 3; }
+    .vitrine .card:nth-child(4) .foto, .vitrine .card:nth-child(5) .foto { aspect-ratio: 16 / 9; }
+    @media (max-width: 1000px) {
+      .vitrine { grid-template-columns: repeat(2, 1fr); }
+      .vitrine .card, .vitrine .card:nth-child(4), .vitrine .card:nth-child(5) { grid-column: span 1; }
+      .vitrine .card:nth-child(5) { grid-column: 1 / -1; }
+      .vitrine .card:nth-child(4) .foto { aspect-ratio: 4 / 3; }
+    }
+    @media (max-width: 600px) {
+      .vitrine { grid-template-columns: 1fr; }
+      .vitrine .card:nth-child(n) { grid-column: auto; }
+      .vitrine .card:nth-child(n) .foto { aspect-ratio: 4 / 3; }
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--grafite-2), var(--grafite)); border: 1px solid var(--grafite-3);
+      border-radius: var(--raio); overflow: hidden; display: flex; flex-direction: column; position: relative;
+      transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+    .card::after { /* brilho que atravessa o card no hover */
+      content: ""; position: absolute; top: 0; left: -75%; width: 50%; height: 100%; pointer-events: none;
+      background: linear-gradient(110deg, transparent, rgba(255, 230, 120, .14), transparent); transform: skewX(-20deg); transition: left .8s ease;
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: var(--brilho); border-color: rgba(255, 212, 0, .45); }
+    .card:hover::after { left: 130%; }
+    .card:hover .foto__principal { transform: scale(1.04); }
+    .card .foto { aspect-ratio: 4 / 3; }
+    .card__tag {
+      position: absolute; top: 12px; left: 12px; z-index: 2; background: rgba(0, 0, 0, .78); color: var(--amarelo);
+      border: 1px solid rgba(255, 212, 0, .4); font-size: .72rem; font-weight: 700; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 5px 10px; border-radius: 999px;
+    }
+    .card__corpo { padding: 22px 20px; display: flex; flex-direction: column; flex: 1; }
+    .card__titulo { font-size: 1.4rem; text-transform: uppercase; }
+    .card__texto { color: var(--texto-suave); font-size: .95rem; }
+    .card__lista { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 6px; flex: 1; align-content: flex-start; }
+    .card__lista li { font-size: .78rem; background: var(--grafite-3); color: var(--texto); padding: 4px 10px; border-radius: 999px; }
+    .vitrine__nota { text-align: center; color: var(--texto-suave); font-size: .9rem; margin-top: 30px; }
+
+    /* =========================================================
+       8. PAINÉIS GENÉRICOS
+       ========================================================= */
+    .painel {
+      background: var(--grafite); border: 1px solid var(--grafite-3); border-radius: var(--raio);
+      padding: clamp(22px, 3vw, 34px); box-shadow: var(--sombra);
+    }
+    .painel h3 { font-size: 1.35rem; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
+    .painel h3 .num, .painel h3 .ic-tit {
+      width: 32px; height: 32px; border-radius: 50%; display: inline-grid; place-items: center; font-size: .95rem;
+      background: var(--amarelo); color: #000; flex-shrink: 0;
+    }
+    .painel h3 .ic-tit svg { width: 18px; height: 18px; }
+
+    /* =========================================================
+       9. ENTREGAS & PAGAMENTOS
+       ========================================================= */
+    .entregas { display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; align-items: stretch; }
+    @media (max-width: 900px) { .entregas { grid-template-columns: 1fr; } }
+    .entrega-agora {
+      display: flex; gap: 14px; align-items: flex-start; padding: 16px 18px; border-radius: 14px; margin-bottom: 22px;
+      background: linear-gradient(135deg, rgba(255, 212, 0, .16), rgba(255, 184, 0, .05)); border: 1px solid rgba(255, 212, 0, .4);
+    }
+    .entrega-agora svg { width: 28px; height: 28px; color: var(--amarelo); flex-shrink: 0; margin-top: 2px; }
+    .entrega-agora strong { display: block; font-family: var(--fonte-titulo); text-transform: uppercase; font-size: 1.15rem; color: var(--amarelo); letter-spacing: .5px; }
+    .entrega-agora span { color: var(--texto); font-size: .95rem; }
+
+    .dias-entrega { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 22px; }
+    .dias-entrega span {
+      padding: 7px 12px; border-radius: 10px; font-size: .82rem; font-weight: 700; letter-spacing: .5px;
+      background: var(--grafite-2); border: 1px solid var(--grafite-3); color: #6f6f6f;
+    }
+    .dias-entrega span.ativo { color: var(--texto); border-color: rgba(255, 212, 0, .45); }
+    .dias-entrega span.hoje { background: var(--amarelo); color: #000; border-color: var(--amarelo); }
+
+    .regras { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 12px; }
+    .regras li {
+      display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; align-items: center;
+      padding: 14px 16px; border-radius: 12px; background: var(--grafite-2); border: 1px solid var(--grafite-3);
+    }
+    .regras .hora {
+      grid-row: span 2; font-family: var(--fonte-titulo); font-size: 1.35rem; color: var(--amarelo); min-width: 92px; text-align: center;
+      border-right: 2px solid var(--grafite-3); padding-right: 14px; line-height: 1.1;
+    }
+    .regras .hora small { display: block; font-family: var(--fonte-texto); font-size: .68rem; color: var(--texto-suave); letter-spacing: 1px; text-transform: uppercase; }
+    .regras b { font-size: 1rem; }
+    .regras em { font-style: normal; color: var(--texto-suave); font-size: .9rem; }
+    .regras li.atual { border-color: var(--amarelo); box-shadow: 0 0 0 1px rgba(255, 212, 0, .3); }
+    .obs-entrega { font-size: .88rem; color: var(--texto-suave); margin: 0 0 18px; }
+    .obs-entrega strong { color: var(--texto); }
+
+    .pagamentos { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .pagamentos span {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 12px;
+      background: var(--grafite-2); border: 1px solid var(--grafite-3); font-weight: 600; font-size: .93rem;
+    }
+    .pagamentos span::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--amarelo); }
+    .pag-sub { font-size: .8rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--texto-suave); font-weight: 600; margin: 0 0 10px; }
+    .pag-vazio { color: var(--texto-suave); font-size: .92rem; margin-bottom: 20px; }
+
+    /* =========================================================
+       10. SELETOR DE PEDIDO (WhatsApp)
+       ========================================================= */
+    .pedido { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: start; }
+    @media (max-width: 900px) { .pedido { grid-template-columns: 1fr; } }
+    fieldset { border: 0; padding: 0; margin: 0 0 26px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip input { position: absolute; opacity: 0; pointer-events: none; }
+    .chip span {
+      display: inline-flex; align-items: center; gap: 8px; cursor: pointer; user-select: none;
+      padding: 10px 16px; border-radius: 999px; border: 2px solid var(--grafite-3); background: var(--grafite-2);
+      font-weight: 600; font-size: .92rem; transition: all .2s ease;
+    }
+    .chip span::before { content: ""; width: 16px; height: 16px; border-radius: 5px; border: 2px solid var(--texto-suave); transition: all .2s; flex-shrink: 0; }
+    .chip span:hover { border-color: rgba(255, 212, 0, .6); }
+    .chip input:checked + span { border-color: var(--amarelo); background: rgba(255, 212, 0, .12); color: var(--amarelo); }
+    .chip input:checked + span::before {
+      background: var(--amarelo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 12px no-repeat;
+      border-color: var(--amarelo);
+    }
+    .chip input:focus-visible + span { outline: 3px solid var(--amarelo); outline-offset: 3px; }
+
+    .campo { margin-bottom: 18px; }
+    .campo label { display: block; font-weight: 600; margin-bottom: 7px; }
+    .campo label small { color: var(--texto-suave); font-weight: 400; }
+    .campo input, .campo textarea {
+      width: 100%; font: inherit; color: var(--texto); background: var(--grafite-2);
+      border: 2px solid var(--grafite-3); border-radius: 12px; padding: 13px 15px; transition: border-color .2s, box-shadow .2s;
+    }
+    .campo textarea { resize: vertical; min-height: 92px; }
+    .campo input::placeholder, .campo textarea::placeholder { color: #7d7d7d; }
+    .campo input:focus, .campo textarea:focus { outline: none; border-color: var(--amarelo); box-shadow: 0 0 0 4px rgba(255, 212, 0, .15); }
+    .aviso-form { font-size: .84rem; color: var(--texto-suave); display: flex; gap: 8px; align-items: flex-start; margin: 14px 0 0; }
+    .aviso-form svg { width: 18px; height: 18px; color: var(--amarelo); flex-shrink: 0; margin-top: 2px; }
+
+    .previa-wrap { position: sticky; top: calc(var(--header-h) + 20px); }
+    .previa {
+      background: #0d1418 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23ffffff' opacity='.05'/%3E%3C/svg%3E");
+      border-radius: 14px; padding: 18px; min-height: 200px; border: 1px solid #1f2c33; margin-bottom: 18px;
+    }
+    .balao {
+      background: #005c4b; color: #e9fbe9; border-radius: 12px 12px 4px 12px; padding: 12px 14px; white-space: pre-wrap;
+      word-break: break-word; font-size: .93rem; line-height: 1.5; margin-left: auto; max-width: 95%; box-shadow: 0 2px 6px rgba(0, 0, 0, .35);
+    }
+    .balao__hora { display: block; text-align: right; font-size: .7rem; opacity: .7; margin-top: 6px; }
+    .msg-erro { color: var(--vermelho); font-size: .88rem; font-weight: 600; min-height: 1.3em; margin: 0 0 10px; }
+
+    /* =========================================================
+       11. DIFERENCIAIS
+       ========================================================= */
+    .diferenciais { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    @media (max-width: 1000px) { .diferenciais { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 540px) { .diferenciais { grid-template-columns: 1fr; } }
+    .dif {
+      padding: 30px 24px; border-radius: var(--raio); background: var(--grafite); border: 1px solid var(--grafite-3);
+      transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease; position: relative; overflow: hidden;
+    }
+    .dif::before {
+      content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 100%;
+      background: linear-gradient(90deg, var(--amarelo), var(--ouro)); transform: scaleX(.25); transform-origin: left; transition: transform .4s ease;
+    }
+    .dif:hover { transform: translateY(-5px); border-color: rgba(255, 212, 0, .4); box-shadow: var(--brilho); }
+    .dif:hover::before { transform: scaleX(1); }
+    .dif__icone {
+      width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center; margin-bottom: 18px;
+      background: rgba(255, 212, 0, .1); color: var(--amarelo); border: 1px solid rgba(255, 212, 0, .3);
+    }
+    .dif__icone svg { width: 28px; height: 28px; }
+    .dif h3 { font-size: 1.28rem; text-transform: uppercase; }
+    .dif p { color: var(--texto-suave); margin: 0; font-size: .95rem; }
+
+    /* =========================================================
+       12. LOCALIZAÇÃO, HORÁRIO E CONTATO
+       ========================================================= */
+    .local { display: grid; grid-template-columns: 1fr 1.15fr; gap: 28px; align-items: stretch; }
+    @media (max-width: 900px) { .local { grid-template-columns: 1fr; } }
+    .info-lista { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 16px; }
+    .info-lista li { display: flex; gap: 14px; align-items: flex-start; }
+    .info-lista .ic { width: 42px; height: 42px; flex-shrink: 0; border-radius: 12px; display: grid; place-items: center; background: rgba(255, 212, 0, .1); color: var(--amarelo); }
+    .info-lista .ic svg { width: 20px; height: 20px; }
+    .info-lista strong { display: block; font-size: .8rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--texto-suave); font-weight: 600; }
+    .info-lista span, .info-lista a { font-weight: 600; }
+
+    .horarios { width: 100%; border-collapse: collapse; margin-bottom: 22px; font-size: .96rem; }
+    .horarios caption { text-align: left; font-family: var(--fonte-titulo); text-transform: uppercase; font-size: 1.2rem; margin-bottom: 10px; }
+    .horarios td { padding: 10px 12px; border-bottom: 1px solid var(--grafite-3); }
+    .horarios td:last-child { text-align: right; font-weight: 600; }
+    .horarios tr.hoje td { background: rgba(255, 212, 0, .12); color: var(--amarelo); font-weight: 700; }
+    .horarios tr.hoje td:first-child { border-left: 4px solid var(--amarelo); }
+    .horarios tr.hoje td:first-child::after {
+      content: "HOJE"; margin-left: 8px; font-size: .66rem; letter-spacing: 1.5px; background: var(--amarelo); color: #000; padding: 2px 7px; border-radius: 999px; vertical-align: middle;
+    }
+    .horarios .fechado { color: var(--texto-suave); font-weight: 500; }
+
+    .redes { display: flex; flex-wrap: wrap; gap: 10px; }
+    .redes a {
+      display: inline-flex; align-items: center; gap: 8px; text-decoration: none; padding: 9px 16px; border-radius: 999px;
+      border: 1px solid var(--grafite-3); color: var(--texto); font-weight: 600; font-size: .9rem; transition: all .2s;
+    }
+    .redes a:hover { border-color: var(--amarelo); color: var(--amarelo); }
+    .redes svg { width: 18px; height: 18px; }
+
+    .mapa { display: flex; flex-direction: column; gap: 14px; }
+    .mapa__frame { position: relative; flex: 1; min-height: 380px; border-radius: var(--raio); overflow: hidden; border: 1px solid rgba(255, 212, 0, .3); box-shadow: var(--sombra); background: var(--grafite-2); }
+    .mapa__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(.25) contrast(1.05); }
+
+    /* =========================================================
+       13. CTA FINAL
+       ========================================================= */
+    .cta-final {
+      background: linear-gradient(135deg, var(--amarelo), var(--ouro)); color: #000; border-radius: calc(var(--raio) + 6px);
+      padding: clamp(32px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; position: relative; overflow: hidden;
+    }
+    .cta-final::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; border: 30px solid rgba(0, 0, 0, .07); }
+    .cta-final h2 { font-size: clamp(1.7rem, 3.5vw, 2.5rem); text-transform: uppercase; margin: 0 0 6px; }
+    .cta-final p { margin: 0; font-weight: 500; }
+    .btn--preto { background: #000; color: var(--amarelo); position: relative; z-index: 1; }
+    .btn--preto:hover { color: var(--amarelo); transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0, 0, 0, .35); }
+
+    /* =========================================================
+       14. RODAPÉ
+       ========================================================= */
+    .rodape { background: #070707; border-top: 3px solid var(--amarelo); padding: 60px 0 26px; font-size: .93rem; }
+    .rodape__grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 36px; margin-bottom: 36px; }
+    @media (max-width: 820px) { .rodape__grid { grid-template-columns: 1fr; } }
+    .rodape h4 { font-family: var(--fonte-titulo); text-transform: uppercase; letter-spacing: 1px; font-size: 1.1rem; color: var(--amarelo); margin: 0 0 14px; }
+    .rodape p, .rodape li { color: var(--texto-suave); }
+    .rodape ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .rodape ul a { color: var(--texto-suave); text-decoration: none; }
+    .rodape ul a:hover { color: var(--amarelo); }
+    .dados-empresa dt { font-size: .74rem; letter-spacing: 1.5px; text-transform: uppercase; color: #8a8a8a; }
+    .dados-empresa dd { margin: 0 0 10px; color: var(--texto); font-weight: 600; }
+    .lgpd-box {
+      background: var(--grafite); border: 1px solid var(--grafite-3); border-left: 4px solid var(--amarelo);
+      border-radius: 12px; padding: 18px 20px; margin-bottom: 26px; color: var(--texto-suave); font-size: .88rem;
+    }
+    .lgpd-box strong { color: var(--texto); }
+    .link-botao { background: none; border: 0; padding: 0; font: inherit; color: var(--amarelo); text-decoration: underline; cursor: pointer; }
+    .link-botao:hover { color: var(--ouro); }
+    .rodape__base { border-top: 1px solid var(--grafite-3); padding-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; color: #8a8a8a; font-size: .85rem; }
+    .assinatura { opacity: .75; }
+    .assinatura strong { color: var(--texto-suave); font-weight: 600; }
+
+    /* =========================================================
+       15. WHATSAPP FLUTUANTE, COOKIES E MODAL
+       ========================================================= */
+    .wa-flutuante {
+      position: fixed; right: 18px; bottom: 18px; z-index: 90; width: 60px; height: 60px; border-radius: 50%;
+      background: var(--verde-wa); color: #fff; display: grid; place-items: center; box-shadow: 0 10px 28px rgba(0, 0, 0, .5);
+      transition: transform .25s ease, bottom .3s ease;
+    }
+    .wa-flutuante:hover { color: #fff; transform: scale(1.08); }
+    .wa-flutuante svg { width: 32px; height: 32px; }
+    body.cookies-visivel .wa-flutuante { bottom: 160px; }
+
+    .cookies {
+      position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 120; max-width: 860px; margin-inline: auto;
+      background: rgba(21, 21, 21, .98); border: 1px solid rgba(255, 212, 0, .35); border-radius: 16px; box-shadow: var(--sombra);
+      padding: 18px 20px; display: none; gap: 16px; align-items: center; flex-wrap: wrap;
+    }
+    .cookies.visivel { display: flex; animation: subir .4s ease; }
+    .cookies p { margin: 0; flex: 1 1 380px; font-size: .9rem; color: var(--texto-suave); }
+    .cookies p strong { color: var(--texto); }
+    .cookies__acoes { display: flex; gap: 10px; flex-wrap: wrap; }
+    @keyframes subir { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+    .modal { border: 0; padding: 0; background: transparent; max-width: min(760px, calc(100% - 28px)); width: 100%; color: var(--texto); }
+    .modal::backdrop { background: rgba(0, 0, 0, .75); backdrop-filter: blur(3px); }
+    .modal__caixa { background: var(--grafite); border: 1px solid rgba(255, 212, 0, .35); border-radius: var(--raio); max-height: 85vh; display: flex; flex-direction: column; overflow: hidden; }
+    .modal__topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 24px; border-bottom: 1px solid var(--grafite-3); }
+    .modal__topo h2 { margin: 0; font-size: 1.4rem; text-transform: uppercase; }
+    .modal__fechar { background: var(--grafite-2); border: 1px solid var(--grafite-3); color: var(--texto); width: 40px; height: 40px; border-radius: 10px; cursor: pointer; font-size: 1.3rem; line-height: 1; }
+    .modal__fechar:hover { border-color: var(--amarelo); color: var(--amarelo); }
+    .modal__corpo { padding: 22px 24px 26px; overflow-y: auto; font-size: .94rem; color: var(--texto-suave); }
+    .modal__corpo h3 { color: var(--amarelo); font-size: 1.1rem; text-transform: uppercase; margin-top: 1.4em; }
+    .modal__corpo h3:first-child { margin-top: 0; }
+    .modal__corpo strong { color: var(--texto); }
+    .modal__corpo ul { padding-left: 20px; }
+
+    /* =========================================================
+       16. ANIMAÇÕES DE ENTRADA (ativadas só via JS)
+       ========================================================= */
+    .js-anim .revelar { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+    .js-anim .revelar.visivel { opacity: 1; transform: none; }
+    .js-anim .revelar[data-atraso="1"] { transition-delay: .1s; }
+    .js-anim .revelar[data-atraso="2"] { transition-delay: .2s; }
+    .js-anim .revelar[data-atraso="3"] { transition-delay: .3s; }
+
+    /* =========================================================
+       17. prefers-reduced-motion — sem animações nem rolagem suave
+       ========================================================= */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important; animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important; transition-delay: 0s !important; scroll-behavior: auto !important;
+      }
+      .js-anim .revelar { opacity: 1 !important; transform: none !important; }
+      .card:hover, .dif:hover, .btn:hover, .wa-flutuante:hover { transform: none !important; }
+      .card:hover .foto__principal { transform: none !important; }
+      .card::after, .status--aberto .status__ponto::after { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#conteudo" class="pular-conteudo">Pular para o conteúdo</a>
+
+  <!-- =========================================================
+       ÍCONES SVG REUTILIZÁVEIS
+       ========================================================= -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.86 9.86 0 0 0 12.04 2zm5.8 14.08c-.24.68-1.42 1.32-1.96 1.37-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12l5 5L20 7"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="i-fone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-rota" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 11l18-8-8 18-2-8-8-2z"/></symbol>
+      <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+      <symbol id="i-moto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M8.5 17h6l3-6h-4l-2-4H8M14 7h3l1.5 4"/></g></symbol>
+      <symbol id="i-cartao" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></g></symbol>
+      <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="i-face" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- =========================================================
+       1. CABEÇALHO
+       ========================================================= -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="marca" aria-label="Carnes Ypê – voltar ao início">
+        <span class="marca__logo" id="logo-wrap">
+          <img src="img/logo.jpg" alt="Logo Carnes Ypê" width="50" height="50" />
+          <span class="monograma" aria-hidden="true">CY</span>
+        </span>
+        <span class="marca__nome">Carnes <span>Ypê</span><small>Jd dos Ipês · São João da Boa Vista</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a class="nav__link" href="#produtos">Produtos</a>
+        <a class="nav__link" href="#entregas">Entregas</a>
+        <a class="nav__link" href="#pedido">Fazer pedido</a>
+        <a class="nav__link" href="#diferenciais">Diferenciais</a>
+        <a class="nav__link" href="#localizacao">Localização</a>
+        <a class="btn btn--wa btn--pequeno" data-wa="geral" href="#" target="_blank" rel="noopener" aria-label="WhatsApp (19) 99674-5602">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> <span data-tel>(19) 99674-5602</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- =========================================================
+         2. HERO
+         ========================================================= -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__marca-agua" id="hero-marca-agua" aria-hidden="true">
+        <img src="img/logo.jpg" alt="" />
+      </div>
+      <div class="container hero__grid">
+        <div>
+          <div class="status revelar" id="status-loja" role="status" aria-live="polite">
+            <span class="status__ponto" aria-hidden="true"></span>
+            <span class="status__texto">Verificando horário…</span>
+            <span class="status__detalhe"></span>
+          </div>
+
+          <h1 class="hero__titulo revelar" id="hero-titulo" data-atraso="1">
+            Carnes <span class="destaque">nobres &amp; Angus</span> suculentas, do churrasco ao dia a dia
+          </h1>
+
+          <p class="hero__texto revelar" data-atraso="2">
+            Na <strong>Carnes Ypê</strong> você encontra cortes selecionados para a rotina da casa, <strong>assados e recheados</strong>,
+            <strong>kits semanais</strong>, <strong>linguiças artesanais</strong> e <strong>peixes</strong>, com
+            <strong>entrega em São João da Boa Vista</strong>. Peça pelo WhatsApp.
+          </p>
+
+          <div class="hero__acoes revelar" data-atraso="3">
+            <a class="btn btn--wa" data-wa="geral" href="#" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-wa"/></svg> Pedir no WhatsApp
+            </a>
+            <a class="btn btn--contorno" href="#pedido">Montar meu pedido</a>
+          </div>
+
+          <ul class="hero__selos revelar" data-atraso="3" aria-label="Especialidades">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Nobres &amp; Angus</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Dia a dia</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Assados</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Kits semanais</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Linguiças artesanais</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Peixes</li>
+            <li><svg aria-hidden="true"><use href="#i-moto"/></svg> Entrega</li>
+          </ul>
+        </div>
+
+        <div class="hero__moldura revelar" data-atraso="1">
+          <div class="foto" data-rotulo="Carnes Ypê">
+            <img class="foto__fundo" src="img/banner.jpg" alt="" aria-hidden="true" />
+            <img class="foto__principal" src="img/banner.jpg" alt="Cortes de carne nobres e suculentos da Carnes Ypê" fetchpriority="high" />
+          </div>
+          <div class="hero__selo-flutuante">Entrega<small>terça a sábado</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. VITRINE DE PRODUTOS E ESPECIALIDADES
+         Para trocar as fotos, substitua os arquivos em img/.
+         A mensagem de cada botão fica em MENSAGENS_WA no <script>.
+         ========================================================= -->
+    <section class="secao secao--alt" id="produtos" aria-labelledby="produtos-titulo">
+      <div class="container">
+        <div class="secao__topo revelar">
+          <span class="etiqueta">Nossa vitrine</span>
+          <h2 class="secao__titulo" id="produtos-titulo">Produtos e <span>especialidades</span></h2>
+          <p class="secao__sub">Escolha a categoria e consulte no WhatsApp o que está disponível hoje.</p>
+        </div>
+
+        <div class="vitrine">
+          <!-- Carnes Nobres & Angus -->
+          <article class="card revelar">
+            <span class="card__tag">Churrasco</span>
+            <div class="foto" data-rotulo="Nobres & Angus">
+              <img class="foto__fundo" src="img/nobres.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <img class="foto__principal" src="img/nobres.jpg" alt="Carnes nobres e Angus" loading="lazy" />
+            </div>
+            <div class="card__corpo">
+              <h3 class="card__titulo">Carnes Nobres &amp; Angus</h3>
+              <p class="card__texto">Cortes selecionados para o churrasco e para as ocasiões especiais.</p>
+              <ul class="card__lista"><li>Angus</li><li>Churrasco</li><li>Ocasiões especiais</li></ul>
+              <a class="btn btn--amarelo btn--pequeno btn--bloco" data-wa="nobres" href="#" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-wa"/></svg> Consultar nobres
+              </a>
+            </div>
+          </article>
+
+          <!-- Dia a dia & Kits semanais -->
+          <article class="card revelar" data-atraso="1">
+            <span class="card__tag">Dia a dia</span>
+            <div class="foto" data-rotulo="Dia a dia & Kits">
+              <img class="foto__fundo" src="img/kits.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <img class="foto__principal" src="img/kits.jpg" alt="Cortes do dia a dia e kits semanais" loading="lazy" />
+            </div>
+            <div class="card__corpo">
+              <h3 class="card__titulo">Dia a Dia &amp; Kits Semanais</h3>
+              <p class="card__texto">Praticidade para a rotina da casa: as carnes da semana já organizadas.</p>
+              <ul class="card__lista"><li>Cortes do dia a dia</li><li>Kits semanais</li></ul>
+              <a class="btn btn--amarelo btn--pequeno btn--bloco" data-wa="kits" href="#" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-wa"/></svg> Consultar kits
+              </a>
+            </div>
+          </article>
+
+          <!-- Linguiças artesanais -->
+          <article class="card revelar" data-atraso="2">
+            <span class="card__tag">Artesanal</span>
+            <div class="foto" data-rotulo="Linguiças artesanais">
+              <img class="foto__fundo" src="img/linguicas.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <img class="foto__principal" src="img/linguicas.jpg" alt="Linguiças artesanais" loading="lazy" />
+            </div>
+            <div class="card__corpo">
+              <h3 class="card__titulo">Linguiças Artesanais</h3>
+              <p class="card__texto">Sabores artesanais para grelhar no churrasco ou cozinhar no dia a dia.</p>
+              <ul class="card__lista"><li>Para grelhar</li><li>Para cozinhar</li></ul>
+              <a class="btn btn--amarelo btn--pequeno btn--bloco" data-wa="linguicas" href="#" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-wa"/></svg> Consultar sabores
+              </a>
+            </div>
+          </article>
+
+          <!-- Assados & Recheados -->
+          <article class="card revelar">
+            <span class="card__tag">Prontos</span>
+            <div class="foto" data-rotulo="Assados & Recheados">
+              <img class="foto__fundo" src="img/assados.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <img class="foto__principal" src="img/assados.jpg" alt="Assados e recheados da Carnes Ypê" loading="lazy" />
+            </div>
+            <div class="card__corpo">
+              <h3 class="card__titulo">Assados &amp; Recheados</h3>
+              <p class="card__texto">Assados e recheados para facilitar o almoço, com acompanhamento de maionese.</p>
+              <ul class="card__lista">
+                <li>Frango assado</li><li>Cupim</li><li>Costela</li><li>Copa lombo</li>
+                <li>Rocambole bovino</li><li>Rocambole de frango</li>
+                <li>Recheados: frango, maminha, lombo e costela</li><li>Maionese</li>
+              </ul>
+              <a class="btn btn--amarelo btn--pequeno btn--bloco" data-wa="assados" href="#" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-wa"/></svg> Encomendar assados
+              </a>
+            </div>
+          </article>
+
+          <!-- Peixes & Iscas -->
+          <article class="card revelar" data-atraso="1">
+            <span class="card__tag">Peixes</span>
+            <div class="foto" data-rotulo="Peixes & Iscas">
+              <img class="foto__fundo" src="img/peixes.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <img class="foto__principal" src="img/peixes.jpg" alt="Filé de tilápia e iscas empanadas" loading="lazy" />
+            </div>
+            <div class="card__corpo">
+              <h3 class="card__titulo">Peixes &amp; Iscas Empanadas</h3>
+              <p class="card__texto">Filé de tilápia e iscas empanadas, práticos para o dia a dia e para petiscar.</p>
+              <ul class="card__lista"><li>Filé de tilápia</li><li>Iscas empanadas</li></ul>
+              <a class="btn btn--amarelo btn--pequeno btn--bloco" data-wa="peixes" href="#" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-wa"/></svg> Consultar peixes
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="vitrine__nota revelar">A disponibilidade dos produtos varia conforme o dia. Confirme pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. ENTREGAS & PAGAMENTOS
+         Regras de entrega e formas de pagamento vêm das constantes.
+         ========================================================= -->
+    <section class="secao" id="entregas" aria-labelledby="entregas-titulo">
+      <div class="container">
+        <div class="secao__topo revelar">
+          <span class="etiqueta">Comodidade</span>
+          <h2 class="secao__titulo" id="entregas-titulo">Entregas &amp; <span>pagamentos</span></h2>
+          <p class="secao__sub">Receba suas carnes em casa, em São João da Boa Vista.</p>
+        </div>
+
+        <div class="entregas">
+          <div class="painel revelar">
+            <h3><span class="ic-tit"><svg aria-hidden="true"><use href="#i-moto"/></svg></span> Sistema de entregas</h3>
+
+            <div class="entrega-agora" role="status" aria-live="polite">
+              <svg aria-hidden="true"><use href="#i-relogio"/></svg>
+              <div><strong id="entrega-titulo">Entregas</strong><span id="entrega-detalhe"></span></div>
+            </div>
+
+            <div class="dias-entrega" id="dias-entrega" aria-label="Dias de entrega"></div>
+            <ul class="regras" id="regras-entrega"></ul>
+
+            <p class="obs-entrega"><strong>Importante:</strong> horários e disponibilidade podem sofrer alterações.
+              Confirme sempre a entrega pelo WhatsApp ao fazer o pedido.</p>
+            <a class="btn btn--wa btn--pequeno" data-wa="entrega" href="#" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-wa"/></svg> Combinar entrega
+            </a>
+          </div>
+
+          <div class="painel revelar" data-atraso="1">
+            <h3><span class="ic-tit"><svg aria-hidden="true"><use href="#i-cartao"/></svg></span> Pagamento</h3>
+            <p class="pag-sub">Formas de pagamento</p>
+            <div class="pagamentos" id="lista-pagamentos"></div>
+            <p class="pag-sub">Vales aceitos</p>
+            <div class="pagamentos" id="lista-vales"></div>
+            <p class="obs-entrega">Dúvidas sobre bandeiras ou vales? Consulte no WhatsApp antes de finalizar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SELETOR RÁPIDO DE PEDIDO / ENCOMENDA
+         Nada vai para servidor: apenas abre o wa.me com o texto.
+         ========================================================= -->
+    <section class="secao secao--alt" id="pedido" aria-labelledby="pedido-titulo">
+      <div class="container">
+        <div class="secao__topo revelar">
+          <span class="etiqueta">Pedido rápido</span>
+          <h2 class="secao__titulo" id="pedido-titulo">Monte seu pedido <span>no WhatsApp</span></h2>
+          <p class="secao__sub">Marque o que procura, descreva os itens e veja a mensagem pronta. Um toque e ela abre no seu WhatsApp.</p>
+        </div>
+
+        <div class="pedido">
+          <form class="painel revelar" id="form-pedido" novalidate>
+            <h3><span class="num">1</span> O que você procura?</h3>
+            <fieldset>
+              <legend class="sr-only">Interesses</legend>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="interesse" value="Carnes Nobres / Churrasco" /><span>Carnes Nobres / Churrasco</span></label>
+                <label class="chip"><input type="checkbox" name="interesse" value="Cortes do dia a dia / Kits semanais" /><span>Dia a dia / Kits semanais</span></label>
+                <label class="chip"><input type="checkbox" name="interesse" value="Linguiças artesanais" /><span>Linguiças artesanais</span></label>
+                <label class="chip"><input type="checkbox" name="interesse" value="Assados / Recheados" /><span>Assados / Recheados</span></label>
+                <label class="chip"><input type="checkbox" name="interesse" value="Peixes / Iscas empanadas" /><span>Peixes / Iscas empanadas</span></label>
+                <label class="chip"><input type="checkbox" name="interesse" value="Entrega / Retirada" /><span>Entrega / Retirada</span></label>
+              </div>
+            </fieldset>
+
+            <h3><span class="num">2</span> Seus dados e itens</h3>
+            <div class="campo">
+              <label for="f-nome">Nome</label>
+              <input id="f-nome" name="nome" type="text" autocomplete="given-name" maxlength="60" placeholder="Como podemos te chamar?" />
+            </div>
+            <div class="campo">
+              <label for="f-itens">Itens / cortes desejados</label>
+              <textarea id="f-itens" name="itens" maxlength="600" placeholder="Ex.: 1 kg de carne moída, 1 frango assado, linguiça artesanal…"></textarea>
+            </div>
+            <div class="campo">
+              <label for="f-obs">Observações <small>(opcional)</small></label>
+              <textarea id="f-obs" name="obs" maxlength="400" placeholder="Ex.: quantidade/peso, tipo de corte, horário, entrega ou retirada…"></textarea>
+            </div>
+
+            <p class="aviso-form">
+              <svg aria-hidden="true"><use href="#i-cadeado"/></svg>
+              <span>Seus dados <strong>não são enviados nem armazenados</strong> por este site. A mensagem é montada no seu navegador e só sai quando você envia no WhatsApp.</span>
+            </p>
+          </form>
+
+          <div class="previa-wrap revelar" data-atraso="1">
+            <div class="painel">
+              <h3><span class="num">3</span> Prévia da mensagem</h3>
+              <div class="previa" aria-live="polite"><div class="balao" id="previa-texto"></div></div>
+              <p class="msg-erro" id="msg-erro" role="alert"></p>
+              <a class="btn btn--wa btn--bloco" id="btn-enviar" href="#" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-wa"/></svg> Enviar pelo WhatsApp
+              </a>
+              <button type="button" class="btn btn--contorno btn--pequeno btn--bloco" id="btn-limpar" style="margin-top:10px">Limpar campos</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. DIFERENCIAIS
+         ========================================================= -->
+    <section class="secao" id="diferenciais" aria-labelledby="dif-titulo">
+      <div class="container">
+        <div class="secao__topo revelar">
+          <span class="etiqueta">Por que a Ypê</span>
+          <h2 class="secao__titulo" id="dif-titulo">Qualidade que dá pra <span>ver e provar</span></h2>
+        </div>
+
+        <div class="diferenciais">
+          <div class="dif revelar">
+            <div class="dif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+            <h3>Qualidade e procedência</h3>
+            <p>Carnes selecionadas com cuidado, para você comprar com confiança.</p>
+          </div>
+          <div class="dif revelar" data-atraso="1">
+            <div class="dif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c3 3.5 6 6.8 6 10.5a6 6 0 0 1-12 0c0-3.7 3-7 6-10.5z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
+            <h3>Suculência e padrão de corte</h3>
+            <p>Cortes feitos no capricho, do jeito certo para cada preparo.</p>
+          </div>
+          <div class="dif revelar" data-atraso="2">
+            <div class="dif__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+            <h3>Variedade</h3>
+            <p>Assados, recheados, kits semanais, linguiças artesanais, peixes e especiais em um só lugar.</p>
+          </div>
+          <div class="dif revelar" data-atraso="3">
+            <div class="dif__icone"><svg aria-hidden="true"><use href="#i-wa"/></svg></div>
+            <h3>Atendimento ágil</h3>
+            <p>Pedidos, encomendas e entregas combinados de forma rápida pelo WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. LOCALIZAÇÃO, HORÁRIO E CONTATO
+         ========================================================= -->
+    <section class="secao secao--alt" id="localizacao" aria-labelledby="local-titulo">
+      <div class="container">
+        <div class="secao__topo revelar">
+          <span class="etiqueta">Venha nos visitar</span>
+          <h2 class="secao__titulo" id="local-titulo">Localização e <span>horários</span></h2>
+        </div>
+
+        <div class="local">
+          <div class="painel revelar">
+            <ul class="info-lista">
+              <li>
+                <span class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+                <div><strong>Endereço</strong><span id="info-endereco"></span></div>
+              </li>
+              <li>
+                <span class="ic"><svg aria-hidden="true"><use href="#i-fone"/></svg></span>
+                <div><strong>Telefone / WhatsApp</strong><a id="info-telefone" data-wa="geral" href="#" target="_blank" rel="noopener"></a></div>
+              </li>
+              <li>
+                <span class="ic"><svg aria-hidden="true"><use href="#i-relogio"/></svg></span>
+                <div><strong>Agora</strong><span id="info-status"></span></div>
+              </li>
+            </ul>
+
+            <table class="horarios" id="tabela-horarios">
+              <caption>Horário de funcionamento</caption>
+              <tbody></tbody>
+            </table>
+
+            <div class="redes" id="redes"></div>
+          </div>
+
+          <div class="mapa revelar" data-atraso="1">
+            <div class="mapa__frame">
+              <iframe id="mapa-iframe" title="Mapa com a localização da Carnes Ypê" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <a class="btn btn--amarelo" id="btn-rota" href="#" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-rota"/></svg> Traçar rota no Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="cta-final revelar" style="margin-top:60px">
+          <div>
+            <h2>Bateu vontade de churrasco?</h2>
+            <p>Chame a Carnes Ypê no WhatsApp e deixe seu pedido separado ou agende a entrega.</p>
+          </div>
+          <a class="btn btn--preto" data-wa="geral" href="#" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg> Falar agora
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       8. RODAPÉ + LGPD
+       ========================================================= -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grid">
+        <div>
+          <h4>Carnes Ypê</h4>
+          <p>Carnes nobres e Angus, cortes do dia a dia, kits semanais, linguiças artesanais, assados, peixes e entrega em São João da Boa Vista – SP.</p>
+          <dl class="dados-empresa">
+            <dt>Razão Social</dt><dd id="rod-razao"></dd>
+            <dt>CNPJ</dt><dd id="rod-cnpj"></dd>
+            <dt>E-mail</dt><dd id="rod-email"></dd>
+          </dl>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#produtos">Produtos e especialidades</a></li>
+            <li><a href="#entregas">Entregas e pagamentos</a></li>
+            <li><a href="#pedido">Fazer pedido</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#localizacao">Localização e horários</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li id="rod-endereco"></li>
+            <li><a data-wa="geral" href="#" target="_blank" rel="noopener">WhatsApp <span data-tel></span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lgpd-box">
+        <strong>Privacidade (LGPD – Lei nº 13.709/2018):</strong> este site não possui banco de dados e
+        <strong>não salva</strong> as informações digitadas no formulário de pedido. A mensagem é montada no seu navegador
+        e só é enviada quando você mesmo a envia pelo WhatsApp. O mapa (Google Maps) e as fontes (Google Fonts) são serviços
+        de terceiros que podem coletar dados técnicos de navegação.
+        <button type="button" class="link-botao" data-abrir-privacidade>Leia a Política de Privacidade</button>.
+      </div>
+
+      <div class="rodape__base">
+        <span>© <span id="ano"></span> Carnes Ypê. Todos os direitos reservados.</span>
+        <span>
+          <button type="button" class="link-botao" data-abrir-privacidade>Política de Privacidade</button> ·
+          <button type="button" class="link-botao" id="btn-rever-cookies">Preferências de cookies</button>
+        </span>
+        <span class="assinatura">Desenvolvido por <strong>T.I. Solution</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="wa-flutuante" data-wa="geral" href="#" target="_blank" rel="noopener" aria-label="Falar com a Carnes Ypê no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- Banner de cookies -->
+  <div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies">
+    <p>
+      <strong>Usamos apenas o essencial.</strong> Este site guarda no seu navegador somente a sua escolha sobre este aviso.
+      O mapa do Google pode usar cookies próprios. Saiba mais na
+      <button type="button" class="link-botao" data-abrir-privacidade>Política de Privacidade</button>.
+    </p>
+    <div class="cookies__acoes">
+      <button type="button" class="btn btn--contorno btn--pequeno" id="cookies-recusar">Só essenciais</button>
+      <button type="button" class="btn btn--amarelo btn--pequeno" id="cookies-aceitar">Aceitar</button>
+    </div>
+  </div>
+
+  <!-- Modal: Política de Privacidade -->
+  <dialog class="modal" id="modal-privacidade" aria-labelledby="priv-titulo">
+    <div class="modal__caixa">
+      <div class="modal__topo">
+        <h2 id="priv-titulo">Política de Privacidade</h2>
+        <button type="button" class="modal__fechar" id="fechar-privacidade" aria-label="Fechar">×</button>
+      </div>
+      <div class="modal__corpo">
+        <h3>1. Quem somos</h3>
+        <p>Este é o site institucional da <strong>Carnes Ypê</strong>, localizada na <span data-preencher="endereco"></span>
+          (<span data-preencher="razao"></span>, CNPJ <span data-preencher="cnpj"></span>). Esta política segue a
+          Lei Geral de Proteção de Dados Pessoais – <strong>LGPD (Lei nº 13.709/2018)</strong>.</p>
+
+        <h3>2. Dados do formulário de pedido</h3>
+        <p>O formulário de pedido <strong>não envia nada para servidores</strong> e <strong>não salva dados em banco de dados</strong>.
+          Nome, itens e observações servem apenas para montar o texto da mensagem dentro do seu navegador. Ao clicar em
+          “Enviar pelo WhatsApp”, o WhatsApp é aberto com a mensagem preenchida, e o envio só acontece se você confirmar.
+          A partir daí, a conversa segue as políticas do próprio WhatsApp (Meta).</p>
+
+        <h3>3. Atendimento e entregas</h3>
+        <p>As informações enviadas pelo WhatsApp (como nome, itens e endereço de entrega) são usadas somente para responder
+          sua consulta, separar o pedido e combinar a retirada ou a entrega.</p>
+
+        <h3>4. Cookies e armazenamento local</h3>
+        <ul>
+          <li><strong>Essencial:</strong> o site salva no seu navegador (localStorage) apenas a sua escolha sobre o aviso de cookies.</li>
+          <li><strong>Terceiros:</strong> o mapa incorporado (Google Maps) e as fontes (Google Fonts) são carregados de servidores do Google,
+            que podem registrar dados técnicos como endereço IP e informações do navegador, conforme a política de privacidade do Google.</li>
+          <li>Não utilizamos cookies de publicidade nem ferramentas de rastreamento próprias.</li>
+        </ul>
+
+        <h3>5. Seus direitos</h3>
+        <p>Pela LGPD, você pode solicitar confirmação, acesso, correção ou exclusão dos seus dados pessoais tratados pela loja.
+          Entre em contato pelo e-mail <span data-preencher="email"></span> ou pelo WhatsApp <span data-tel></span>.</p>
+
+        <h3>6. Atualizações</h3>
+        <p>Esta política pode ser atualizada a qualquer momento. Última atualização: <span id="priv-data"></span>.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    /* =============================================================
+       ⚙️ CONFIGURAÇÕES DA LOJA — EDITE AQUI
+       WhatsApp, horários, entregas, pagamentos, endereço, redes e
+       dados da empresa estão todos centralizados neste bloco.
+       ============================================================= */
+
+    // WhatsApp: só números, com DDI 55 + DDD + número
+    const WHATSAPP_NUMERO = "5519996745602";
+    const TELEFONE_EXIBICAO = "(19) 99674-5602";
+
+    // Fuso horário de referência (horário de Brasília)
+    const FUSO_HORARIO = "America/Sao_Paulo";
+
+    // Horário de FUNCIONAMENTO da loja — 0 = Domingo … 6 = Sábado.
+    // Cada dia: lista de intervalos ["HH:MM", "HH:MM"]. Use [] para fechado.
+    // Aceita mais de um intervalo: [["07:00","12:00"],["14:00","19:00"]]
+    // ⚠️ VALORES DE EXEMPLO — CONFIRMAR COM O CLIENTE ANTES DE PUBLICAR.
+    const HORARIOS = {
+      0: [["07:00", "12:00"]],   // Domingo
+      1: [["07:00", "19:00"]],   // Segunda
+      2: [["07:00", "19:00"]],   // Terça
+      3: [["07:00", "19:00"]],   // Quarta
+      4: [["07:00", "19:00"]],   // Quinta
+      5: [["07:00", "19:00"]],   // Sexta
+      6: [["07:00", "18:00"]]    // Sábado
+    };
+
+    // Sistema de ENTREGAS (confirmado: terça a sábado)
+    const ENTREGAS = {
+      dias: [2, 3, 4, 5, 6],        // 2 = Terça … 6 = Sábado
+      corte: "12:00",               // pedidos até este horário…
+      entregaManhaAte: "14:00",     // …são entregues até este horário
+      entregaTardeApos: "16:00",    // pedidos após o corte: entrega a partir deste horário
+      limiteEntrega: "19:00"        // horário limite das entregas
+    };
+
+    // Formas de PAGAMENTO e VALES — liste só o que o cliente confirmar.
+    // Itens nesta lista aparecem no site; vale vazio mostra "consulte".
+    const PAGAMENTOS = ["Cartão de débito", "Cartão de crédito", "Pix"]; // ⚠️ confirmar com o cliente
+    const VALES = [];  // Ex.: ["Nome do vale 1", "Nome do vale 2"] — só os confirmados
+
+    // Endereço (texto, mapa e rota)
+    const ENDERECO = {
+      logradouro: "Av. Profª. Isette Correa Fontão, 1220",
+      bairro: "Jd dos Ipês",
+      cidade: "São João da Boa Vista",
+      uf: "SP",
+      cep: ""                         // preencher se quiser exibir o CEP
+    };
+
+    // Redes sociais oficiais — só aparecem as que tiverem URL preenchida
+    const REDES_SOCIAIS = [
+      { nome: "Instagram", url: "", icone: "i-insta" },
+      { nome: "Facebook",  url: "", icone: "i-face" }
+    ];
+
+    // Dados da empresa (rodapé e Política de Privacidade)
+    const EMPRESA = { razaoSocial: "", cnpj: "", email: "" };
+
+    // Mensagens prontas dos botões (atributo data-wa)
+    const MENSAGENS_WA = {
+      geral:     "Olá, Carnes Ypê! Vim pelo site e gostaria de fazer um pedido.",
+      nobres:    "Olá, Carnes Ypê! Vim pelo site e gostaria de consultar as Carnes Nobres e Angus disponíveis.",
+      kits:      "Olá, Carnes Ypê! Vim pelo site e gostaria de saber sobre os cortes do dia a dia e os kits semanais.",
+      linguicas: "Olá, Carnes Ypê! Vim pelo site e gostaria de consultar os sabores de linguiças artesanais.",
+      assados:   "Olá, Carnes Ypê! Vim pelo site e gostaria de consultar/encomendar assados e recheados.",
+      peixes:    "Olá, Carnes Ypê! Vim pelo site e gostaria de consultar o filé de tilápia e as iscas empanadas.",
+      entrega:   "Olá, Carnes Ypê! Vim pelo site e gostaria de combinar uma entrega."
+    };
+
+    const PRIVACIDADE_ATUALIZADA_EM = "26/11/2026";
+
+    /* =============================================================
+       LÓGICA DO SITE (não é preciso editar abaixo)
+       ============================================================= */
+    (function () {
+      "use strict";
+
+      const $ = (s, c = document) => c.querySelector(s);
+      const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
+      const DIAS = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
+      const DIAS_CURTOS = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+      const PENDENTE = '<span class="a-confirmar">(a preencher)</span>';
+      const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const escapar = t => String(t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+      /* ---------- WhatsApp ---------- */
+      const linkWhats = msg => `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(msg)}`;
+      $$("[data-wa]").forEach(el => { el.href = linkWhats(MENSAGENS_WA[el.dataset.wa] || MENSAGENS_WA.geral); });
+      $$("[data-tel]").forEach(el => { el.textContent = TELEFONE_EXIBICAO; });
+      $("#info-telefone").textContent = TELEFONE_EXIBICAO;
+
+      /* ---------- Fallback de imagens ---------- */
+      function vigiarImagem(wrapper, img) {
+        const falhou = () => wrapper.classList.add("sem-imagem");
+        img.addEventListener("error", falhou);
+        if (img.complete && img.naturalWidth === 0 && img.getAttribute("loading") !== "lazy") falhou();
+      }
+      $$(".foto").forEach(f => { const i = $(".foto__principal", f); if (i) vigiarImagem(f, i); });
+      const logoWrap = $("#logo-wrap");
+      vigiarImagem(logoWrap, $("img", logoWrap));
+
+      /* ---------- Marca d'água do logo no Hero ---------- */
+      const marcaAgua = $("#hero-marca-agua");
+      if (marcaAgua) {
+        const imgMarca = $("img", marcaAgua);
+        const ocultarMarca = () => marcaAgua.classList.add("oculto");
+        if (imgMarca) {
+          imgMarca.addEventListener("error", ocultarMarca);
+          window.addEventListener("load", () => {
+            if (imgMarca.complete && imgMarca.naturalWidth === 0) ocultarMarca();
+          });
+        }
+      }
+
+      window.addEventListener("load", () => {
+        $$(".foto").forEach(f => { const i = $(".foto__principal", f); if (i && i.complete && i.naturalWidth === 0) f.classList.add("sem-imagem"); });
+        const l = $("img", logoWrap); if (l.complete && l.naturalWidth === 0) logoWrap.classList.add("sem-imagem");
+      });
+
+      /* ---------- Header e menu mobile ---------- */
+      const header = $(".header");
+      const aoRolar = () => header.classList.toggle("rolado", window.scrollY > 20);
+      window.addEventListener("scroll", aoRolar, { passive: true }); aoRolar();
+
+      const toggle = $("#menu-toggle"), nav = $("#nav");
+      const fecharMenu = () => { nav.classList.remove("aberto"); toggle.setAttribute("aria-expanded", "false"); toggle.setAttribute("aria-label", "Abrir menu"); };
+      toggle.addEventListener("click", () => {
+        const aberto = nav.classList.toggle("aberto");
+        toggle.setAttribute("aria-expanded", String(aberto));
+        toggle.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+      });
+      $$("a", nav).forEach(a => a.addEventListener("click", fecharMenu));
+      document.addEventListener("keydown", e => { if (e.key === "Escape") fecharMenu(); });
+
+      if ("IntersectionObserver" in window) {
+        const links = $$(".nav__link");
+        const obsNav = new IntersectionObserver(ents => ents.forEach(en => {
+          if (en.isIntersecting) links.forEach(l => l.classList.toggle("ativo", l.getAttribute("href") === "#" + en.target.id));
+        }), { rootMargin: "-45% 0px -50% 0px" });
+        ["produtos", "entregas", "pedido", "diferenciais", "localizacao"].forEach(id => { const s = document.getElementById(id); if (s) obsNav.observe(s); });
+      }
+
+      /* ---------- Animações de entrada (respeita reduced-motion) ---------- */
+      if (!reduzMovimento.matches && "IntersectionObserver" in window) {
+        document.documentElement.classList.add("js-anim");
+        const obs = new IntersectionObserver((ents, o) => ents.forEach(en => {
+          if (en.isIntersecting) { en.target.classList.add("visivel"); o.unobserve(en.target); }
+        }), { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+        $$(".revelar").forEach(el => obs.observe(el));
+      }
+      if (reduzMovimento.addEventListener) {
+        reduzMovimento.addEventListener("change", e => { if (e.matches) $$(".revelar").forEach(el => el.classList.add("visivel")); });
+      }
+
+      /* ---------- Hora atual no fuso configurado ---------- */
+      function agoraNoFuso() {
+        const p = new Intl.DateTimeFormat("en-US", { timeZone: FUSO_HORARIO, weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date());
+        const g = t => (p.find(x => x.type === t) || {}).value;
+        let h = parseInt(g("hour"), 10); if (h === 24) h = 0;
+        return { dia: { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[g("weekday")], minutos: h * 60 + parseInt(g("minute"), 10) };
+      }
+      const paraMin = hhmm => { const [h, m] = hhmm.split(":").map(Number); return h * 60 + m; };
+      const fh = hhmm => hhmm.endsWith(":00") ? hhmm.slice(0, 2).replace(/^0/, "") + "h" : hhmm.replace(/^0/, "").replace(":", "h");
+      const nomeDiaRelativo = (i, d) => i === 0 ? "hoje" : i === 1 ? "amanhã" : DIAS[d].toLowerCase();
+
+      /* ---------- Aberto / fechado ---------- */
+      function proximaAbertura(dia, minutos) {
+        for (let i = 0; i < 8; i++) {
+          const d = (dia + i) % 7;
+          for (const [ini] of (HORARIOS[d] || [])) {
+            if (i > 0 || paraMin(ini) > minutos) return `Abre ${nomeDiaRelativo(i, d)} às ${fh(ini)}`;
+          }
+        }
+        return "";
+      }
+      function calcularStatus() {
+        const { dia, minutos } = agoraNoFuso();
+        for (const [ini, fim] of (HORARIOS[dia] || [])) {
+          if (minutos >= paraMin(ini) && minutos < paraMin(fim)) {
+            return paraMin(fim) - minutos <= 30
+              ? { classe: "quase", texto: "Fecha em breve", detalhe: `até ${fh(fim)}` }
+              : { classe: "aberto", texto: "Aberto agora", detalhe: `até ${fh(fim)}` };
+          }
+        }
+        return { classe: "fechado", texto: "Fechado agora", detalhe: proximaAbertura(dia, minutos) };
+      }
+
+      /* ---------- Tabela de horários ---------- */
+      $("#tabela-horarios tbody").innerHTML = [1, 2, 3, 4, 5, 6, 0].map(d => {
+        const iv = HORARIOS[d] || [];
+        const txt = iv.length ? iv.map(([a, f]) => `${fh(a)} às ${fh(f)}`).join(" · ") : '<span class="fechado">Fechado</span>';
+        return `<tr data-dia="${d}"><td>${DIAS[d]}</td><td>${txt}</td></tr>`;
+      }).join("");
+
+      /* ---------- Entregas: dias, regras e status ao vivo ---------- */
+      $("#dias-entrega").innerHTML = [1, 2, 3, 4, 5, 6, 0].map(d =>
+        `<span data-dia="${d}" class="${ENTREGAS.dias.includes(d) ? "ativo" : ""}" title="${DIAS[d]}${ENTREGAS.dias.includes(d) ? " – com entrega" : " – sem entrega"}">${DIAS_CURTOS[d]}</span>`
+      ).join("");
+      $("#regras-entrega").innerHTML = `
+        <li data-regra="manha"><span class="hora"><small>Pedidos até</small>${fh(ENTREGAS.corte)}</span>
+          <b>Entrega até as ${fh(ENTREGAS.entregaManhaAte)}</b><em>Peça pela manhã e receba no início da tarde.</em></li>
+        <li data-regra="tarde"><span class="hora"><small>Pedidos após</small>${fh(ENTREGAS.corte)}</span>
+          <b>Entrega a partir das ${fh(ENTREGAS.entregaTardeApos)}</b><em>Pedidos da tarde saem no segundo período.</em></li>
+        <li data-regra="limite"><span class="hora"><small>Entregas até</small>${fh(ENTREGAS.limiteEntrega)}</span>
+          <b>Horário limite das entregas</b><em>Combine o melhor horário pelo WhatsApp.</em></li>`;
+
+      function proximoDiaEntrega(dia) {
+        for (let i = 1; i <= 7; i++) { const d = (dia + i) % 7; if (ENTREGAS.dias.includes(d)) return nomeDiaRelativo(i, d); }
+        return "";
+      }
+      function statusEntrega() {
+        const { dia, minutos } = agoraNoFuso();
+        const diaComEntrega = ENTREGAS.dias.includes(dia);
+        let titulo, detalhe, regra = null;
+        if (diaComEntrega && minutos < paraMin(ENTREGAS.corte)) {
+          titulo = "Hoje tem entrega!";
+          detalhe = `Pedindo até as ${fh(ENTREGAS.corte)}, a previsão é de entrega até as ${fh(ENTREGAS.entregaManhaAte)}.`;
+          regra = "manha";
+        } else if (diaComEntrega && minutos < paraMin(ENTREGAS.limiteEntrega)) {
+          titulo = "Hoje tem entrega!";
+          detalhe = `Pedidos feitos agora: entrega a partir das ${fh(ENTREGAS.entregaTardeApos)} (até as ${fh(ENTREGAS.limiteEntrega)}). Confirme a disponibilidade no WhatsApp.`;
+          regra = "tarde";
+        } else {
+          titulo = "Próxima entrega: " + proximoDiaEntrega(dia);
+          detalhe = `Entregas de terça a sábado. Já pode deixar seu pedido agendado pelo WhatsApp.`;
+        }
+        $("#entrega-titulo").textContent = titulo;
+        $("#entrega-detalhe").textContent = detalhe;
+        $$("#regras-entrega li").forEach(li => li.classList.toggle("atual", li.dataset.regra === regra));
+        $$("#dias-entrega span").forEach(s => s.classList.toggle("hoje", Number(s.dataset.dia) === dia && diaComEntrega));
+      }
+
+      /* ---------- Atualização periódica (a cada minuto) ---------- */
+      function atualizarTempo() {
+        const s = calcularStatus();
+        const el = $("#status-loja");
+        el.classList.remove("status--aberto", "status--quase", "status--fechado");
+        el.classList.add("status--" + s.classe);
+        $(".status__texto", el).textContent = s.texto;
+        $(".status__detalhe", el).textContent = s.detalhe ? "· " + s.detalhe : "";
+        $("#info-status").textContent = s.texto + (s.detalhe ? " · " + s.detalhe : "");
+
+        const { dia } = agoraNoFuso();
+        $$("#tabela-horarios tr").forEach(tr => {
+          const hoje = Number(tr.dataset.dia) === dia;
+          tr.classList.toggle("hoje", hoje);
+          hoje ? tr.setAttribute("aria-current", "date") : tr.removeAttribute("aria-current");
+        });
+        statusEntrega();
+      }
+      atualizarTempo();
+      setInterval(atualizarTempo, 60 * 1000);
+
+      /* ---------- Pagamentos e vales ---------- */
+      const chips = lista => lista.map(p => `<span>${escapar(p)}</span>`).join("");
+      $("#lista-pagamentos").innerHTML = PAGAMENTOS.length ? chips(PAGAMENTOS) : '<p class="pag-vazio">Consulte as formas de pagamento no WhatsApp.</p>';
+      $("#lista-vales").innerHTML = VALES.length ? chips(VALES) : '<p class="pag-vazio">Consulte no WhatsApp os vales e bandeiras aceitos.</p>';
+
+      /* ---------- Endereço, mapa e rota ---------- */
+      const endTexto = [ENDERECO.logradouro, ENDERECO.bairro, `${ENDERECO.cidade} – ${ENDERECO.uf}`, ENDERECO.cep && "CEP " + ENDERECO.cep].filter(Boolean).join(", ");
+      $("#info-endereco").textContent = endTexto;
+      $("#rod-endereco").textContent = endTexto;
+      const buscaMapa = `${ENDERECO.logradouro}, ${ENDERECO.bairro}, ${ENDERECO.cidade} - ${ENDERECO.uf}`;
+      $("#mapa-iframe").src = "https://www.google.com/maps?q=" + encodeURIComponent(buscaMapa) + "&output=embed";
+      $("#btn-rota").href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(buscaMapa);
+
+      /* ---------- Redes sociais (só as preenchidas) ---------- */
+      const redes = REDES_SOCIAIS.filter(r => /^https?:\/\//.test(r.url || ""));
+      if (redes.length) {
+        $("#redes").innerHTML = redes.map(r => `<a href="${escapar(r.url)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#${r.icone || "i-link"}"/></svg>${escapar(r.nome)}</a>`).join("");
+      } else { $("#redes").remove(); }
+
+      /* ---------- Dados da empresa ---------- */
+      $("#rod-razao").innerHTML = EMPRESA.razaoSocial ? escapar(EMPRESA.razaoSocial) : PENDENTE;
+      $("#rod-cnpj").innerHTML = EMPRESA.cnpj ? escapar(EMPRESA.cnpj) : PENDENTE;
+      $("#rod-email").innerHTML = EMPRESA.email ? `<a href="mailto:${escapar(EMPRESA.email)}">${escapar(EMPRESA.email)}</a>` : PENDENTE;
+      $$("[data-preencher]").forEach(el => {
+        const v = { razao: EMPRESA.razaoSocial, cnpj: EMPRESA.cnpj, email: EMPRESA.email, endereco: endTexto }[el.dataset.preencher];
+        el.innerHTML = v ? escapar(v) : PENDENTE;
+      });
+      $("#priv-data").textContent = PRIVACIDADE_ATUALIZADA_EM;
+      $("#ano").textContent = new Date().getFullYear();
+
+      /* ---------- Seletor de pedido: prévia ao vivo ---------- */
+      const form = $("#form-pedido"), previa = $("#previa-texto"), btnEnviar = $("#btn-enviar"), erro = $("#msg-erro");
+
+      function montarMensagem() {
+        const nome = $("#f-nome").value.trim();
+        const itens = $("#f-itens").value.trim();
+        const obs = $("#f-obs").value.trim();
+        const interesses = $$('input[name="interesse"]:checked', form).map(i => i.value);
+        let msg = `Olá, Carnes Ypê! ${nome ? `Meu nome é ${nome}. ` : ""}Vim pelo site e gostaria de fazer um pedido/encomenda.`;
+        if (interesses.length) msg += `\n\n*Interesse:*\n${interesses.map(i => "• " + i).join("\n")}`;
+        if (itens) msg += `\n\n*Itens / cortes:*\n${itens}`;
+        if (obs) msg += `\n\n*Observações:*\n${obs}`;
+        return { msg, valido: Boolean(itens || interesses.length) };
+      }
+      function atualizarPrevia() {
+        const { msg } = montarMensagem();
+        previa.textContent = msg;
+        const hora = document.createElement("span");
+        hora.className = "balao__hora";
+        hora.textContent = new Intl.DateTimeFormat("pt-BR", { timeZone: FUSO_HORARIO, hour: "2-digit", minute: "2-digit" }).format(new Date()) + " ✓✓";
+        previa.appendChild(hora);
+        btnEnviar.href = linkWhats(msg);
+        erro.textContent = "";
+      }
+      form.addEventListener("input", atualizarPrevia);
+      form.addEventListener("change", atualizarPrevia);
+      form.addEventListener("submit", e => e.preventDefault());
+      btnEnviar.addEventListener("click", e => {
+        if (!montarMensagem().valido) {
+          e.preventDefault();
+          erro.textContent = "Marque um interesse ou descreva os itens desejados antes de enviar.";
+          $("#f-itens").focus();
+        }
+      });
+      $("#btn-limpar").addEventListener("click", () => { form.reset(); atualizarPrevia(); $("#f-nome").focus(); });
+      atualizarPrevia();
+
+      /* ---------- Modal de Política de Privacidade ---------- */
+      const modal = $("#modal-privacidade");
+      let ultimoFoco = null;
+      const abrirModal = () => {
+        ultimoFoco = document.activeElement;
+        typeof modal.showModal === "function" ? modal.showModal() : modal.setAttribute("open", "");
+        $("#fechar-privacidade").focus();
+      };
+      const fecharModal = () => { typeof modal.close === "function" ? modal.close() : modal.removeAttribute("open"); };
+      modal.addEventListener("close", () => { if (ultimoFoco) ultimoFoco.focus(); });
+      $$("[data-abrir-privacidade]").forEach(b => b.addEventListener("click", abrirModal));
+      $("#fechar-privacidade").addEventListener("click", fecharModal);
+      modal.addEventListener("click", e => { if (e.target === modal) fecharModal(); });
+
+      /* ---------- Banner de cookies ---------- */
+      const CHAVE = "carnesype_consentimento", banner = $("#cookies");
+      const ler = () => { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } };
+      const salvar = v => { try { localStorage.setItem(CHAVE, v); } catch (e) { /* navegação privada */ } };
+      const mostrar = () => { banner.classList.add("visivel"); document.body.classList.add("cookies-visivel"); };
+      const esconder = () => { banner.classList.remove("visivel"); document.body.classList.remove("cookies-visivel"); };
+      if (!ler()) mostrar();
+      $("#cookies-aceitar").addEventListener("click", () => { salvar("aceito"); esconder(); });
+      $("#cookies-recusar").addEventListener("click", () => { salvar("essenciais"); esconder(); });
+      $("#btn-rever-cookies").addEventListener("click", mostrar);
+    })();
+  </script>
+</body>
+</html>
